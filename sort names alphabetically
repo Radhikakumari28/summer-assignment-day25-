@@ -26,4 +26,4 @@ int main() {
         printf("%s\n", names[i]);
 
     return 0;
-}
+} 
